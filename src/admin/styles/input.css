@@ -1,0 +1,58 @@
+@import "tailwindcss" source(none);
+@source "../client";
+
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark;
+  logs: false;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-base-100: var(--buzz-white);
+  --color-base-200: var(--buzz-paper);
+  --color-base-300: var(--buzz-line);
+  --color-base-content: var(--buzz-ink);
+  --color-primary: var(--buzz-honey);
+  --color-primary-content: var(--buzz-on-honey);
+  --color-accent: var(--buzz-link);
+  --color-accent-content: var(--buzz-white);
+  --color-neutral: var(--buzz-ink);
+  --color-neutral-content: var(--buzz-white);
+  --radius-box: 30px;
+  --depth: 0;
+}
+
+@plugin "daisyui/theme" {
+  name: "dark";
+  prefersdark: true;
+  --color-base-100: #1c1c1c;
+  --color-base-200: var(--buzz-night);
+  --color-base-300: #2e2e2e;
+  --color-base-content: #f5f3ef;
+  --color-primary: var(--buzz-honey);
+  --color-primary-content: var(--buzz-on-honey);
+  --color-accent: var(--buzz-honey);
+  --color-accent-content: var(--buzz-on-honey);
+  --color-neutral: #f5f3ef;
+  --color-neutral-content: var(--buzz-night);
+  --radius-box: 30px;
+  --depth: 0;
+}
+
+@layer base {
+  body {
+    @apply min-h-screen bg-base-200 text-base-content;
+  }
+}
+
+@layer utilities {
+  .menu {
+    --menu-active-bg: var(--color-primary);
+    --menu-active-fg: var(--color-primary-content);
+  }
+
+  .btn:not(.join-item) {
+    border-radius: 9999px;
+  }
+}

@@ -1,0 +1,55 @@
+@font-face {
+  font-family: Poppins;
+  src: url("./poppins-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("./poppins-extrabold.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Display";
+  src: url("./inter-display.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Vazirmatn;
+  src: url("./vazirmatn.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F;
+}
+
+/* nostr.buzz: honey on warm paper, and on charcoal in the dark. */
+:root {
+  --buzz-honey: #fbbf24;
+  --buzz-honey-hover: #f59e0b;
+  --buzz-on-honey: #1a1612;
+  --buzz-link: #b45309;
+  --buzz-night: #131313;
+  --buzz-ink: #1c1917;
+  --buzz-muted: #625b54;
+  --buzz-tint: #fbf3dc;
+  --buzz-paper: #f7f4ee;
+  --buzz-white: #fff;
+  --buzz-line: #e7e0d4;
+  --buzz-font: Vazirmatn, "Inter Display", system-ui, sans-serif;
+  --buzz-heading: Vazirmatn, Poppins, var(--buzz-font);
+}
+
+:where(body) {
+  font-family: var(--buzz-font);
+  font-weight: 500;
+}
+
+:where(h1, h2, h3, .buzz-heading) {
+  font-family: var(--buzz-heading);
+  letter-spacing: -0.03em;
+}
